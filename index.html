@@ -1,0 +1,395 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10281f"><title>侠客汇｜2027 战略规划</title><style>:root {
+  --font: "PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC","Heiti SC",Arial,sans-serif;
+  --digits: "Helvetica Neue",Arial,var(--font);
+  --night: #10281f;
+  --ink: #141e19;
+  --muted: #52615a;
+  --green: #087447;
+  --leaf: #a6ed9d;
+  --mist: #f2f6f3;
+  --line: #d5dfd8;
+  --wire: #acbdb1;
+  --frame-pad: clamp(24px,5.55vw,84px);
+  color-scheme: light;
+  font: 16px/1.55 var(--font);
+  color: var(--ink);
+  background: white;
+}
+* {box-sizing:border-box}
+body,h1,h2,h3,h4,p,figure,ol,dl,dd {margin:0}
+a {color:inherit}
+button {font:inherit;color:inherit;background:transparent;cursor:pointer;border:0}
+button,a,[role=button] {-webkit-tap-highlight-color:transparent}
+:where(button,a,[role=button]):focus-visible {outline:3px solid var(--green);outline-offset:4px}
+h1,h2,h3 {font-family:var(--font);line-height:1.16;letter-spacing:-.032em;text-wrap:balance}
+.frame,.mast-inner {width:100%;max-width:1512px;margin:auto;padding-inline:var(--frame-pad)}
+section[id] {scroll-margin-top:16px}
+.skip {position:fixed;top:-100px;left:10px;color:var(--night);background:white;z-index:5}
+.skip:focus {top:10px}
+.mast,.hero-band {background:var(--night);color:#f5faf7}
+.mast-inner {min-height:65px;display:flex;align-items:center;gap:18px;position:relative}
+.mast-inner:after {content:"";position:absolute;bottom:0;left:var(--frame-pad);right:var(--frame-pad);border-bottom:1px solid #365045}
+.brand {display:inline-flex;align-items:center;gap:9px;font-size:23px;font-weight:700;text-decoration:none}
+.brand svg {width:27px;height:25px;color:var(--leaf)}
+.mast nav {margin-left:auto;display:flex;gap:27px}.mast nav a {font-size:14px;text-decoration:none;color:#d9e4dd}
+.mast nav a:hover,.mast nav a:focus-visible {color:var(--leaf);text-decoration:underline;text-underline-offset:5px}
+.mast :focus-visible,.hero-band :focus-visible {outline-color:var(--leaf)}
+.cover {display:grid;grid-template-columns:minmax(0,1.7fr) minmax(325px,.94fr);gap:clamp(30px,5vw,82px);padding:clamp(22px,2.2vw,35px) 0 clamp(23px,2.2vw,36px);align-items:center}
+.subtitle {color:#d1e2d5;font-size:14px;font-weight:550}
+.subtitle span {color:#799a86;padding:0 4px}
+h1 {font-size:clamp(37px,4.1vw,64px);font-weight:700;line-height:1.18;margin:0 0 12px}
+h1 span,h1 em {white-space:nowrap}h1 em {color:var(--leaf);font-style:normal}
+.position {margin-top:7px;max-width:39em;color:#dae5dd;font-size:clamp(16px,1.18vw,19px);line-height:1.65;text-wrap:pretty}
+.text-link,.detail-button {font-size:14px;font-weight:550;color:var(--green);padding:3px 0;text-align:left;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9ab9a6}
+.text-link:hover,.detail-button:hover {text-decoration-color:currentColor}
+.cover .text-link {color:#d6f5cf;text-decoration-color:#6f9b7c;margin-top:13px}
+.revenue {min-width:0;padding-left:clamp(18px,2.6vw,40px);border-left:1px solid #40594c;font-variant-numeric:tabular-nums}
+.revenue figcaption {display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding-bottom:8px;border-bottom:1px solid #496554}
+#revenue-title {font-size:16px;font-weight:650;color:#f4faf4}
+.revenue-total {color:var(--leaf);white-space:nowrap;font-size:14px;font-weight:600}
+.revenue-total strong {font:620 clamp(32px,3vw,48px)/1 var(--digits);letter-spacing:-.035em}
+.revenue table {width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;white-space:nowrap}
+.revenue th,.revenue td {padding:3px 0;text-align:right}
+.revenue tr>:first-child {text-align:left}
+.revenue thead th {padding-top:8px;color:#b9cdc0;font-size:13px;font-weight:500}
+.fee-tiers th {font-weight:500}.fee-tiers td:last-child,.revenue-groups td {font-weight:650}
+.fee-tiers tr:last-child>* {padding-bottom:7px}
+.revenue-groups {border-top:1px solid #496554}.revenue-groups th {font-weight:550}.revenue-groups tr:first-child>* {padding-top:7px}
+.section-intro,.channel-bar,.network-top,.inspector-top {display:flex;justify-content:space-between;align-items:center;gap:14px}
+.section-intro {padding:26px 0 15px}
+.section-intro h2,.action-heading h2 {font-size:clamp(29px,2.55vw,40px);font-weight:690}
+.channel-bar {padding:0 0 13px;border-bottom:1px solid var(--line)}
+.switch {display:inline-flex;gap:2px;padding:3px;border-radius:7px;background:var(--mist)}
+.switch button {border-radius:5px;padding:6px 13px;min-height:35px;font-size:14px;font-weight:550;color:var(--muted)}
+.switch button:hover {background:#e1eae4}
+.switch button[aria-pressed=true] {color:white;background:var(--night)}
+.flow-key {display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}.flow-key i {width:25px;height:3px;border-radius:2px;background:var(--green)}
+.atlas-grid {display:grid;grid-template-columns:minmax(0,2.17fr) minmax(255px,1fr);gap:clamp(22px,3vw,52px);padding:18px 0}
+.network {min-width:0;border-radius:9px;background:var(--mist);padding:18px clamp(15px,1.5vw,26px) 9px}
+.network-top h3 {font-weight:650;font-size:clamp(18px,1.5vw,23px)}
+.network-top>span,.inspector-top {color:var(--muted);font-size:13px}
+.desktop-map {display:grid;align-items:center;min-height:175px}
+.desktop-map svg {width:100%;height:auto;display:block;overflow:visible;margin-top:5px}
+.trade-wire {fill:none;stroke:var(--wire);stroke-width:1.5;stroke-linejoin:round}
+.trade-wire.active {stroke:var(--green);stroke-width:2.65}
+.role-box {fill:#e5ede7;stroke:#c2d2c7;stroke-width:1}
+.role-title,.route-title {fill:var(--ink);font-size:19px;font-weight:650}
+.role-label,.route-label {fill:var(--muted);font-size:14px}
+.route {cursor:pointer}.route rect {fill:#fff;stroke:#c0cfc5;transition:fill .14s ease-out,stroke .14s ease-out}
+.route:hover rect {stroke:var(--green);fill:#e6f3e9}
+.route[aria-pressed=true] rect {fill:#143f2e;stroke:#143f2e}
+.route[aria-pressed=true] .route-title {fill:#fff}.route[aria-pressed=true] .route-label {fill:#c5dec9}
+.choice-dot {stroke:#81988a;fill:none}.route[aria-pressed=true] .choice-dot {fill:var(--leaf);stroke:var(--leaf)}
+.mobile-map {display:none}
+.inspector {padding:6px 0;display:flex;flex-direction:column;align-items:stretch}
+.inspector-top {font-weight:580}.inspector-top span:first-child {color:var(--green)}.inspector-top span:last-child {font-weight:450}
+.inspector h3 {font-size:clamp(27px,2.1vw,33px);margin:8px 0 6px;font-weight:680}
+.scenario {font-size:15px;color:var(--muted);line-height:1.6;text-wrap:pretty}
+.value-list {display:grid;gap:6px;margin:12px 0 14px}.value-list>div {display:grid;grid-template-columns:max-content 1fr;gap:10px;align-items:baseline;font-size:14px}
+.annual-rate {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:11px 0;margin:0 0 11px;border-block:1px solid var(--line)}
+.annual-rate[hidden] {display:none}
+.annual-rate b,.annual-rate small {display:block}.annual-rate b {font-size:14px;font-weight:650}.annual-rate small {font-size:12px;color:var(--muted)}
+.annual-rate p {color:var(--green);white-space:nowrap}.annual-rate strong {font:650 clamp(24px,2vw,30px)/1.2 var(--digits);letter-spacing:-.03em}.annual-rate p span {font-size:14px}
+.value-list dt {font-weight:650}.detail-button {align-self:flex-start;margin-top:auto}
+.detail-button span {margin-left:5px}.extension {display:flex;align-items:center;gap:20px;padding:13px 0;border-block:1px solid var(--line)}
+.extension>strong {font-size:14px}.extension-path {display:flex;gap:11px;align-items:center;font-size:15px}
+.extension-path i {font-style:normal;color:var(--muted)}.extension-path b {color:#145936;font-weight:620}
+.extension .text-link {margin-left:auto}
+.action-section {display:grid;grid-template-columns:1fr 2.3fr;gap:32px;padding:30px 0 35px}
+.year {font-family:var(--digits);font-weight:550;line-height:1.06;font-size:23px;letter-spacing:-.02em;color:var(--green);margin-bottom:5px}
+.action-list {border-top:1px solid #aabbaf}
+.action-list button {display:grid;grid-template-columns:minmax(65px,.33fr) 1.65fr 23px;align-items:center;text-align:left;gap:12px;width:100%;border-bottom:1px solid var(--line);padding:13px 2px}
+.action-list button:hover {background:var(--mist)}.action-list button>span:first-child {font-size:14px;color:var(--muted)}
+.action-list b {font-size:clamp(16px,1.27vw,20px);font-weight:570}.plus {font-size:20px;color:var(--green)}
+footer {display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid var(--line);padding:15px 0 26px;color:var(--muted);font-size:13px}
+footer div {display:flex;gap:20px}footer a {text-underline-offset:4px}footer a:hover {color:var(--green)}
+dialog {position:fixed;inset:0 0 0 auto;margin:0;width:min(565px,100%);height:100%;max-width:100%;max-height:100dvh;padding:0;border:0;border-left:1px solid var(--line);background:#fff;color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop {background:rgba(10,25,18,.45)}.modalOpen {overflow:hidden}
+.drawerTop {display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1;padding:14px clamp(20px,3vw,39px);color:#e3eee7;background:var(--night);font-size:14px}
+#close {color:white;padding:5px 10px;border:1px solid #628070;border-radius:5px}#close:focus-visible {outline-color:var(--leaf)}
+#contents {padding:25px clamp(20px,3vw,39px) 48px}#contents h2 {font-size:clamp(28px,2.5vw,39px);margin-bottom:23px}
+#contents figcaption {font-weight:650;margin-bottom:10px}.steps,.pairs {list-style:none;padding:0;border-top:1px solid var(--line);counter-reset:step}
+.steps li,.pair {display:grid;grid-template-columns:1fr 1.65fr;align-items:baseline;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.steps li {grid-template-columns:23px .95fr 1.65fr;counter-increment:step}
+.steps li:before {content:counter(step,decimal-leading-zero);font:600 14px var(--digits);color:var(--green)}
+.steps b,.pair b {font-size:16px;font-weight:610}.steps small,.pair small {font-size:15px;color:var(--muted)}
+.fact {padding:15px 17px;background:var(--mist);border-radius:6px;display:grid;gap:5px;margin:22px 0}
+.fact b {font-size:14px;color:var(--green)}
+.evidence {border-block:1px solid var(--line)}.evidence summary {cursor:pointer;padding:14px 0;font-weight:650}
+.intro,.datum dd {color:#435149;line-height:1.7}.datum {margin:17px 0}.datum dt {font-weight:650;margin-bottom:3px}
+.dataTable {border-collapse:collapse;width:100%;text-align:left;font-size:15px}.dataTable th,.dataTable td {padding:9px 4px;border-bottom:1px solid var(--line)}
+.dataTable tbody th {font-weight:600;white-space:nowrap}.dataTable thead th {color:var(--muted);font-size:14px}
+@media (max-width:1100px) {
+  .cover {grid-template-columns:1.45fr .9fr;gap:4%}.revenue {padding-left:18px}
+  .atlas-grid {grid-template-columns:minmax(0,1.84fr) minmax(230px,1fr);gap:18px}.network {padding-inline:12px}
+}
+@media (max-width:1100px) {
+  .atlas-grid {grid-template-columns:1fr;gap:13px}.network {padding:15px 19px 10px}
+  .inspector {display:grid;grid-template-columns:1.18fr 1fr;gap:3px 20px;padding:4px 0}
+  .inspector-top {grid-column:1/-1}.inspector h3,.scenario {grid-column:1}
+  .annual-rate {grid-column:2;margin:5px 0}.inspector .value-list {grid-column:2;grid-row:2/4;margin:4px 0}.detail-button {grid-column:2;justify-self:start;margin-top:6px}
+}
+@media (max-width:760px) {
+  :root {--frame-pad:20px}.mast-inner {min-height:56px;gap:10px}.brand {font-size:20px}.brand svg {width:22px}
+  .mast nav {gap:12px}.mast nav a {font-size:13px}
+  .cover {grid-template-columns:1fr;gap:18px;padding:25px 0 22px}.cover h1 {font-size:clamp(30px,7.9vw,52px);margin:0 0 8px}
+  .position {line-height:1.55}.cover .text-link {margin-top:8px}
+  .revenue {padding:12px 0 0;border-left:0;border-top:1px solid #40594c}
+  .revenue figcaption {padding-bottom:7px}.revenue-total strong {font-size:32px}
+  .section-intro {padding:20px 0 13px}.section-intro h2,.action-heading h2 {font-size:28px}.section-intro .text-link {font-size:13px}
+  .atlas-grid {padding:14px 0;gap:13px}.network-top h3 {font-size:19px}.network-top>span {font-size:12px}
+  .inspector {display:flex;gap:0}.inspector-top {width:100%}.inspector h3 {font-size:25px}
+  .inspector .value-list {margin:8px 0}.detail-button {margin:4px 0 0}
+  .extension {flex-wrap:wrap;gap:5px 13px}.extension-path {gap:7px}.extension .text-link {margin-left:0}
+  .action-section {grid-template-columns:1fr;gap:14px;padding:22px 0}.action-heading {display:flex;align-items:baseline;gap:12px}.year {margin:0;font-size:20px}
+  .action-list button {grid-template-columns:56px 1fr 17px;gap:8px}.action-list b {font-size:16px}
+  footer {flex-wrap:wrap}.flow-key {font-size:12px}
+}
+@media (max-width:540px) {
+  .mast nav a:first-child {display:none}.mast nav {gap:10px}
+  .channel-bar {gap:5px}.switch button {padding:6px 9px}.flow-key {gap:4px}.flow-key i {width:13px}
+  .desktop-map {display:none}.mobile-map {display:block}.network {padding:13px 14px 7px}
+  .mobile-end {display:flex;align-items:baseline;gap:7px;margin:11px 0}.mobile-end b {font-size:15px}.mobile-end small {font-size:13px;color:var(--muted)}
+  .mobile-routes {display:grid;gap:5px;margin-left:7px;padding-left:16px;border-left:1px solid var(--wire)}
+  .mobile-routes button {position:relative;display:flex;gap:6px;align-items:center;justify-content:space-between;text-align:left;border:1px solid #bdcec3;border-radius:5px;min-height:44px;padding:7px 10px;font-size:15px;background:#fff}
+  .mobile-routes button:before {content:"";position:absolute;left:-17px;width:16px;border-top:1px solid var(--wire)}
+  .mobile-routes small {font-size:12px}.mobile-routes button[aria-pressed=true] {color:white;background:#143f2e;border-color:#143f2e}
+  .mobile-routes button[aria-pressed=true] small {color:#c5dec9}.mobile-routes button[aria-pressed=true]:before {border-color:var(--green)}
+  .extension>strong {width:100%}.extension-path {font-size:14px}.steps li {grid-template-columns:22px 1fr}.steps small {grid-column:2}.pair {grid-template-columns:1fr;gap:2px}
+}
+@media (max-width:370px) {
+  :root {--frame-pad:14px}.flow-key {display:none}.mast nav {gap:8px}.cover h1 {font-size:29px}
+  .section-intro {gap:6px}.section-intro h2 {font-size:25px}.switch button {font-size:13px}.network-top>span {font-size:11px}
+}
+@media (prefers-reduced-motion:reduce) {.route rect {transition:none}}
+
+.hardware {border-top:1px solid var(--line);padding:26px 0 34px}
+.hardware-heading,.hardware-body {display:grid;gap:clamp(22px,3vw,48px)}
+.hardware-heading {grid-template-columns:1fr 2.3fr;align-items:center;background:var(--night);color:white;border-radius:8px;padding:24px clamp(16px,2vw,30px)}
+.hardware-heading h2 {font-size:clamp(27px,2.6vw,40px)}
+.hardware-definition h3 {color:var(--leaf);font-size:14px;letter-spacing:0;font-weight:550}
+.hardware-definition blockquote {margin:5px 0 0;font-size:clamp(18px,1.55vw,25px);font-weight:550;line-height:1.5;text-wrap:pretty}
+.hardware-body {grid-template-columns:minmax(0,1.6fr) minmax(240px,1fr);margin-top:23px}
+.hardware-body h3 {margin-bottom:12px;font-size:19px;font-weight:650}
+.hardware-stages {list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.hardware-stages li {display:grid;grid-template-columns:74px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.stage-range {font:600 15px/1.6 var(--digits);color:var(--green);white-space:nowrap}
+.hardware-stages h4 {font-size:16px}.hardware-body p {margin-top:3px;font-size:15px;line-height:1.65;color:var(--muted)}
+.hardware-start .text-link {margin-top:10px}.hardware-ideas details {border-top:1px solid var(--line)}
+.hardware-ideas details:last-child {border-bottom:1px solid var(--line)}
+.hardware-ideas summary {cursor:pointer;padding:12px 0;font-size:15px;font-weight:550}
+.hardware-ideas summary::marker {color:var(--green)}.hardware-ideas details p {margin:0 0 13px}
+@media (max-width:760px) {
+  .hardware {padding:20px 0 24px}
+  .hardware-heading,.hardware-body {grid-template-columns:1fr;gap:13px}
+  .hardware-heading {padding:17px}.hardware-body {margin-top:17px;gap:20px}
+  .hardware-stages li {grid-template-columns:62px 1fr;gap:8px}
+}
+
+.project-link {align-self:flex-start;margin-top:6px}
+.trade-project {border-top:1px solid var(--line);scroll-margin-top:16px}
+.trade-project>summary {list-style:none;display:flex;align-items:center;gap:16px;padding:14px 0;cursor:pointer}
+.trade-project>summary::-webkit-details-marker {display:none}
+.trade-project>summary>span:first-child {display:grid}
+.trade-project>summary small,.trade-target {font-size:13px;color:var(--muted)}
+.trade-project>summary strong {font-size:19px;font-weight:650}
+.trade-target {margin-left:auto}
+.trade-target b {margin-left:5px;color:var(--green);font:650 18px var(--font);white-space:nowrap}
+.trade-toggle {color:var(--green);width:16px;text-align:center}.trade-toggle:before {content:"＋"}.trade-project[open] .trade-toggle:before {content:"－"}
+.trade-content {display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,4vw,65px);padding:8px 0 22px}
+.trade-content h3 {margin:7px 0;font-size:17px}.trade-content p,.trade-rights dd {font-size:15px;color:var(--muted);line-height:1.6}
+.trade-content p+h3 {margin-top:15px}.trade-rights>div {display:grid;grid-template-columns:118px 1fr;gap:8px;border-top:1px solid var(--line);padding:7px 0}
+.trade-rights dt {font-weight:600;font-size:14px}.trade-content .trade-note {margin-top:8px;font-size:13px}
+.trade-forecast {width:100%;margin:12px 0;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.trade-forecast th,.trade-forecast td {padding:7px 0;border-block-end:1px solid var(--line);text-align:right}
+.trade-forecast th:first-child {text-align:left}.trade-forecast tbody th {font-weight:550}.trade-forecast tfoot {color:var(--green);font-weight:650}
+@media(max-width:760px){
+  .trade-content {grid-template-columns:1fr;gap:12px}.trade-project>summary {gap:6px}.trade-target {text-align:right}.trade-target b {display:block}
+  .trade-rights>div {grid-template-columns:108px 1fr}.trade-content h3 {font-size:16px}
+}
+
+.trade-assumptions {margin-top:10px}.trade-assumptions summary {font-size:14px;color:var(--green);cursor:pointer}.trade-assumptions p {margin-top:5px;font-size:13px}
+</style></head>
+<body><a href="#map" class="skip">跳到交易图谱</a>
+<header class="mast"><div class="mast-inner"><a class="brand" href="#why" aria-label="侠客汇，返回战略定位"><svg viewBox="0 0 34 30" aria-hidden="true"><path d="M1 6h16l-6 8H1zm16 10h16v8H11z" fill="currentColor"/></svg>侠客汇</a><nav aria-label="汇报目录"><a href="#why">战略定位</a><a href="#map">交易图谱</a><a href="#actions">年度行动</a><a href="#ai-hardware">AI 算力</a></nav></div></header>
+<main><div class="hero-band"><div class="frame"><section class="cover" id="why" aria-labelledby="headline">
+<div class="cover-copy"><h1 id="headline"><span>侠客汇 <em>2027</em></span> <span>战略规划</span></h1><p class="subtitle">二手自由贸易 <span>／</span> 全品类会员制</p><p class="position">我们的目标是成为 B2B 自由贸易中最大、最专业的商户选择平台，让商户按货况和周转需求，以最低成本找到合适的卖法。</p><button class="text-link" data-panel="purpose" aria-haspopup="dialog">为什么做商户选择平台</button></div>
+<figure class="revenue" aria-labelledby="revenue-title">
+<figcaption><span id="revenue-title">测算总收入</span><span class="revenue-total"><strong>2,900</strong> 万元</span></figcaption>
+<table aria-label="付费档位及 AI 算力硬件收入测算"><thead><tr><th scope="col">付费单价</th><th scope="col">付费人数</th><th scope="col">测算收入</th></tr></thead>
+<tbody class="fee-tiers"><tr><th scope="row">400 元</th><td>20,000 人</td><td>800 万元</td></tr><tr><th scope="row">3,000 元</th><td>2,500 人</td><td>750 万元</td></tr><tr><th scope="row">15,000 元</th><td>300 人</td><td>450 万元</td></tr></tbody>
+<tbody class="revenue-groups"><tr><th colspan="2" scope="row">三档付费小计</th><td>2,000 万元</td></tr><tr><th colspan="2" scope="row">AI 算力硬件</th><td>900 万元</td></tr></tbody>
+</table></figure>
+</section></div></div>
+<div class="frame"><section id="map" class="atlas" aria-labelledby="map-title"><div class="section-intro"><h2 id="map-title">商户交易图谱</h2><button data-panel="rhythm" aria-haspopup="dialog" class="text-link">对照各业务的使用时机</button></div>
+<div class="channel-bar"><div class="switch" role="group" aria-label="选择卖货方向"><button data-channel="online" aria-pressed="true">线上 · 小 B 卖货</button><button data-channel="offline" aria-pressed="false">线下 · 核心商户卖货</button></div><span class="flow-key"><i></i>所选货流</span></div>
+<div class="atlas-grid"><div class="network"><div class="network-top"><h3 id="direction-title">离散商户找买家</h3><span>点选卖法看付费价值</span></div><div class="desktop-map"><svg id="trade-svg" viewBox="0 0 760 236" role="group" aria-labelledby="direction-title" aria-describedby="diagram-desc"></svg></div><div class="mobile-map" id="mobile-map"></div></div>
+<aside class="inspector" aria-live="polite" aria-atomic="true"><div class="inspector-top"><span>当前卖法</span><span id="path-type"></span></div><h3 id="selected-name"></h3><p class="scenario" id="selected-scenario"></p><dl class="value-list" id="selected-pay"></dl><div class="annual-rate" id="annual-rate" hidden><div><b id="rate-benefit"></b><small>历史专项标价</small></div><p><strong id="rate-number"></strong> <span>元/年</span></p></div><button id="biz-open" class="detail-button" aria-haspopup="dialog">查看交易流程与收费明细 <span aria-hidden="true">＋</span></button><a class="text-link project-link" id="trade-link" href="#wechat-trade" hidden>查看微信同行贸易群专项</a></aside></div>
+<details class="trade-project" id="wechat-trade">
+<summary><span><small>一口价 · 微信私域</small><strong>微信同行贸易群</strong></span><span class="trade-target">2027 暂定营收目标 <b>1,000 万元</b></span><span class="trade-toggle" aria-hidden="true"></span></summary>
+<div class="trade-content"><div><h3>群里解决什么需求</h3>
+<p>卖家按自己的价格发布硬通货，对口买家能及时看货、回应和接单。App 承接库存持续挂牌；微信群靠固定同行、群规和担保支付，提高快卖效率。</p>
+<h3>谁为哪些权益付费</h3><dl class="trade-rights">
+<div><dt>首群免费</dt><dd>同行商户经审核可免费进一个群，体验交易和担保工具。</dd></div>
+<div><dt>599 元／新增群</dt><dd>买卖双方均可按需增购。典型需求是高频买家想多看一个群的货源；每新增一个群单独付费。</dd></div>
+<div><dt>3,000 元／会员</dt><dd>面向活跃、可信的商户，拟设专属群，支持跨群分发商品、物流折扣及担保服务。先款额度、适用范围与风控规则待定。</dd></div>
+</dl><p class="trade-note">加群与会员两项权益独立购买、互不赠送。群内 1‰ 支付通道费率属于产品能力。</p></div>
+<div><h3>2027 专项测算</h3><p>免费群全年累计拉新 <strong>10 万用户</strong>，先看用户规模，再看付费收入。</p>
+<table class="trade-forecast" aria-label="微信同行贸易群年度标价测算"><thead><tr><th scope="col">付费权益</th><th scope="col">目标量</th><th scope="col">标价推算</th></tr></thead><tbody><tr><th scope="row">加群 · 599 元</th><td>1 万人次</td><td>599 万元</td></tr><tr><th scope="row">会员 · 3,000 元</th><td>2,000 人</td><td>600 万元</td></tr></tbody><tfoot><tr><th scope="row" colspan="2">按标价推算合计</th><td>1,199 万元</td></tr></tfoot></table>
+<p class="trade-note">会上考虑实际收费折损，全年暂按 <strong>1,000 万元</strong>推进。专项单列，首页总盘仍为 2,900 万元。</p><details class="trade-assumptions"><summary>查看实收估计与待定项</summary><p>会员档按标价推算 600 万元，会中另有约 400 万–500 万元的实收估计。两档折损尚未逐项确定；退款窗口、续费安排和独立在途额度产品仍待定案。</p></details></div></div></details>
+<div class="extension"><strong>抢单品类拓展</strong><span class="extension-path"><span>手机非标货</span><i aria-hidden="true">→</i><b>3C 数码全品类</b></span><a href="#ai-hardware" class="text-link">AI 算力硬件业务规划</a></div></section>
+<section class="action-section" id="actions" aria-labelledby="action-title"><div class="action-heading"><p class="year">2027</p><h2 id="action-title">年度行动</h2></div><div class="action-list">
+<button data-panel="actionQuote" aria-haspopup="dialog"><span>报价单</span><b>让更多卖家找到兜底收价</b><span class="plus" aria-hidden="true">＋</span></button>
+<button data-panel="actionFixed" aria-haspopup="dialog"><span>一口价</span><b>App 挂牌，微信贸易群快卖</b><span class="plus" aria-hidden="true">＋</span></button>
+<button data-panel="actionBid" aria-haspopup="dialog"><span>抢单</span><b>增加线索与主动报价，探索担保先款</b><span class="plus" aria-hidden="true">＋</span></button>
+<button data-panel="actionAI" aria-haspopup="dialog"><span>AI 算力</span><b>从企业二手服务器回收跑通首单</b><span class="plus" aria-hidden="true">＋</span></button>
+</div></section>
+<section class="hardware" id="ai-hardware" aria-labelledby="hardware-title">
+<div class="hardware-heading"><h2 id="hardware-title">AI 算力硬件</h2><div class="hardware-definition"><h3>业务定位</h3><blockquote>让存量GPU及AI相关算力设备更可靠地流通，并且更容易投入使用。</blockquote></div></div>
+<div class="hardware-body"><div class="hardware-start"><h3>从企业二手服务器回收起步</h3>
+<ol class="hardware-stages"><li><span class="stage-range" aria-label="从零到零点一">0 → 0.1</span><div><h4>跑通一笔回收订单</h4><p>上线回收入口，走访深圳企业，对接 7–8 家能快速报价的商户。企业提交设备清单，经估价、验收，由经销商接货。</p></div></li>
+<li><span class="stage-range" aria-label="从零点一到一">0.1 → 1</span><div><h4>把履约做成标准</h4><p>用实单沉淀估价、验收和交付标准。逐步建立自营能力，由合作商户补充品类和区域，再向已有客户验证采购、租赁、维修和部署需求。</p></div></li></ol>
+<button data-panel="ai" aria-haspopup="dialog" class="text-link">查看交易双方与收益方式</button></div>
+<div class="hardware-ideas"><h3>核心思考</h3>
+<details><summary>为什么选二手服务器？</summary><p>相比直接交易稀缺算力卡，服务器单笔门槛较低，已有经销商可以接货。设备换代的企业，也是后续算力服务的潜在客户。侠客智算侧重新品采销，侠客汇从二手非标设备切入。</p></details>
+<details><summary>哪些环节值得自己做？</summary><p>企业卖旧设备时，首先要确认谁能估准价格、上门验收、按约结算。早期借助服务商交付，自营优先掌握估价、验收标准和客户关系，争取下一次设备换代订单。</p></details>
+<details><summary>行业教育起什么作用？</summary><p>围绕真实设备和应用案例开展交流，找到有回收、采购或部署需求的企业。教育用于获客和验证需求，首阶段用回收订单检验业务能否成立。</p></details></div></div></section>
+<footer><span>侠客汇 · 2027 战略规划</span><div><a href="https://zhuanspirit.feishu.cn/sheets/VnAUsRFphhmduDtjLbYcqBNVn5f?sheet=148d50" target="_blank" rel="noopener noreferrer">2027 OP 主表</a><a href="https://zhuanspirit.feishu.cn/docx/A2wldbKbNotlpLxpPEFc0T7xnUe" target="_blank" rel="noopener noreferrer">业务规划资料</a></div></footer></div></main>
+<dialog id="drawer" aria-labelledby="detailTitle"><div class="drawerTop"><span id="group"></span><button id="close" type="button" aria-label="关闭详情">关闭 ×</button></div><article id="contents"></article></dialog>
+<script type="application/json" id="panelData">{"purpose": {"group": "战略定位", "title": "为什么需要侠客汇", "intro": "同行卖出同一件货，可以有不同的优先级：有人要确定的收价，有人要快速回款，也有人愿意多等几个真正懂货的买家。", "rows": [["为什么是选择平台", "用一种卖法承接所有商户，会让非标货难以定价，也让异地商户难以交付。侠客汇让商户按货况、定价意愿和履约条件选择卖法。"], ["行业定位", "愿景是成为 B2B 自由贸易中最大、最专业的商户选择平台。用熟悉的产品作类比，侠客汇想成为特定同行交易场景里更专业的“闲鱼”。"], ["三年服务谁", "找到 2,000 个年付费能力达到 8 万元的核心用户，连接 5 万个离散小 B。8 万元是用户能力口径。5 万人覆盖线上卖方和线下买方、调货方两种角色。"]], "figure": {"caption": "商户的选择依据", "kind": "choice", "items": [["收价明确", "看报价单"], ["心里有价", "一口价卖"], ["货难估价", "多人竞价"], ["异地库存", "委托代卖"]], "point": "三年服务对象", "value": "2,000 个核心付费用户，5 万个离散小 B。单个核心用户年付费能力达 8 万元。"}}, "quotes": {"group": "线上同行交易", "title": "报价单兜底", "intro": "卖家希望发货前就知道谁愿意收、按什么标准收。专业回收商则需要持续取得符合自己收货标准的货源。", "rows": [["核心方案", "回收商公布当期报价与质检标准。卖家看价发货，回收商质检后打款。流程和预期收价明确，报价随行情波动，通常贴近市价。"], ["谁付费、买什么", "专业回收商为公示报价、长期收货的入口付费。报价单专项权益历史标价 14,999 元/年。"], ["需求节奏", "有收货需求时持续报价，随行情调整。卖家在每次决定出货时查看。"], ["2027 动作", "扩大报价单的影响力，让更多持货商户在出货时能找到对应回收商。"]], "figure": {"caption": "报价单如何成交", "kind": "steps", "items": [["查当期报价", "按机型、货况找收货商"], ["卖家发货", "按公开收货标准出货"], ["质检打款", "回收商验货后付款"]], "point": "回收商付费", "value": "报价专项历史标价 14,999 元/年，购买持续收货的入口。"}}, "fixed": {"group": "线上同行交易", "title": "一口价 · App＋微信", "intro": "卖家已有要价，希望省去反复议价。货盘需要持续流通时，和手里刚好有一批硬通货时，需要不同的买家响应方式。", "rows": [["App｜持续挂牌", "有库存、要周转的商户按自己的价格挂牌。挂牌卖家为发布、持续展示和被同行找到付费，发布专项权益历史标价 2,999 元/年。"], ["微信｜硬通货快卖", "担保贸易群组织固定、活跃、懂货的买家，以群规、担保支付、AI 与人工风控降低付款顾虑。2027 年重点经营群内响应和成交。"], ["产品能力｜1‰", "群内交易支付手续费为 1‰。据业务团队目前掌握的报价，这是全国 B2B 交易能找到的最低线上通道费率。该项不计入侠客汇收费收入。"], ["1＋1 怎么配合", "App 承接长时间展示和按需找货，微信群让合适买家快速看到并接货。后续先款按买家已付款及卖家风险额度设计。"], ["微信同行贸易群权益", "审核后首群免费。599 元解锁一个额外群；3,000 元高价值会员另购，拟提供专属群、跨群分发及物流等权益。先款方案待风控验证。"]], "figure": {"caption": "一口价的两条出货路径", "kind": "choice", "items": [["持续周转的库存", "App 自由市场挂牌，同行按要价购买"], ["适合快卖的硬通货", "微信群触达固定买家，担保支付"]], "point": "App 挂牌与微信群权益", "value": "App 发布专项历史标价 2,999 元/年。微信群另行测算加群及会员收入；群内 1‰ 为支付通道费率。"}}, "bid": {"group": "线上同行交易", "title": "抢单 · 让识货的人出价", "intro": "大花、南宁花、偏门型号及部分折叠屏、容量规格等非硬通货，常需要多个对口买家估价。", "rows": [["核心方案", "卖家按货况发布线索，多个专业买家主动报价或议价。本地回收仓收到的货也能接入这张买家网。"], ["谁付费、买什么", "卖家为触达识货买家支付线索发布费，3 元/条。专业买家为竞拍和取得对口货源付费，竞拍专项历史标价 2,999 元/年。拓展品类可另行定价。"], ["拟建的先款结算", "买家付款后，平台评估卖家风险，符合条件的卖家可在核定额度内提前结算。额度、条件和到账时点待设计。"], ["怎么做大", "增加有效线索，让各品类买家看到自己能估价的货并主动报价。先拓展手机、3C 数码全品类，再研究 AI 硬件发布与竞拍。"]], "figure": {"caption": "非标货如何找到识货买家", "kind": "steps", "items": [["发布货况", "卖家发非硬通货线索"], ["多方出价", "专业买家竞价或议价"], ["担保结算", "拟支持有条件先款"]], "point": "卖家与专业买家付费", "value": "卖家付线索发布费 3 元/条。买家竞拍专项历史标价 2,999 元/年，多品类可另行定价。"}}, "market": {"group": "线下卖货与调货", "title": "线下通讯城 · 驻场自卖", "intro": "专营品类或有深库存的商户愿意在本地经营档口。离散小 B 则需要看现货、比货况，缺货时能找到同行调货。", "rows": [["核心方案", "核心商户驻场展示、验货和交付。离散小 B 按档口品类找货，现场议价、补货或提货。"], ["谁付费、买什么", "承租商户为固定档口、面向同行的客流和线下经营空间付租。OP 按 6,000 元/档口/月作情景测算，租金分配待核。"], ["怎样协作", "通讯城聚集来买货的人。共享仓可把异地货主的现货带入同一市场，按库存状态锁货。"]], "figure": {"caption": "通讯城里的货流", "kind": "steps", "items": [["商户驻场", "展示深库存或专营品类"], ["小 B 看货", "现场验货、议价、调货"], ["档口交付", "确认货况后提货"]], "point": "承租商户付费", "value": "为经营位置和稳定同行客流付租。OP 情景按 6,000 元/档口/月测算。"}}, "warehouse": {"group": "线下卖货与调货", "title": "代卖仓（共享仓）", "intro": "异地货主手里有深库存或专业品类货盘，想把货卖到深圳，又不想自己承担本地销售、仓管和交付。", "rows": [["核心方案", "货主保留货权、描述责任和底价。仓方在授权范围内代卖，逐台锁货，普通寄售卖后结算。货主自有渠道、通讯城与线上可共同找买家。"], ["谁付费、买什么", "寄售货主为本地代卖、仓储和出货服务付费。曾讨论在库 1 元/台/日、出货 10 元/台，实际收费仍待商户验证。"], ["与回收仓的区别", "共享仓承接已有库存，服务货主寄售。回收仓从本地收货场景获得货源，再接全国买家报价。"]], "figure": {"caption": "寄售库存如何交付", "kind": "steps", "items": [["货主授权", "寄货到深圳，保留货权和底价"], ["多路同售", "仓方、通讯城及线上共同找买家"], ["锁货交付", "逐台锁货，普通寄售卖后结算"]], "point": "寄售货主付费", "value": "购买在库与出货服务。讨论价为在库 1 元/台/日、出货 10 元/台，待商户验证。"}}, "ai": {"group": "AI 算力硬件", "title": "谁卖设备，谁为交易和服务买单", "intro": "企业出售退役服务器。早期先由已有经销商接货，之后再从企业客户的采购和使用需求延伸服务。", "figure": {"caption": "首笔回收交易中的角色", "kind": "choice", "items": [["持货企业", "提交设备清单，出售退役资产并获得回收款"], ["侠客汇与服务商", "提供估价、验收、回收和交付"], ["经销商", "按实际订单采购整机或可流通的部件"]], "point": "收益方式", "value": "自营回收与转售赚取买卖价差。合作履约的分成，以及维修、部署等服务的委托方和报价，按实单验证。"}, "rows": [["后续客户价值", "服务器采购方和已有回收客户，都可能在设备换代时产生租赁、维修、部署或资产处置需求。优先通过真实订单确认谁愿意为哪项服务付费。"]]}, "rhythm": {"group": "业务关系", "title": "什么时候会用哪种卖法？", "intro": "按商户需求的触发时点对照。当前资料不足以比较同一商户在各业务的实际交易频率。", "rows": [["持续收货｜报价单", "收货商有持续采购需求，随行情维护报价。卖家出货前查看。"], ["库存周转｜一口价", "按库存持续挂牌。遇到适合流通的硬通货，进群快速找买家。"], ["逐笔估价｜抢单", "出现非标货或偏门型号时，逐笔发线索、找识货的买家报价。"], ["本地履约｜通讯城与代卖仓", "通讯城承接日常补货、调货。代卖仓按批入仓，再逐台履约。"], ["项目交付｜AI 算力", "企业处置设备、部署设备或需要专业服务时触发。"]], "figure": {"caption": "各业务在什么时候发生", "kind": "compare", "items": [["报价单", "随行情更新，持续收货"], ["一口价", "库存挂牌，遇适销货进群快卖"], ["抢单", "有非标货时逐笔询价"], ["通讯城", "线下补货或临时调货"], ["代卖仓", "按批入仓，逐台出货"], ["AI 算力", "按设备处置、交付项目触发"]], "point": "比较口径", "value": "按需求触发时点对照。跨业务的单户实测频次尚待补齐。"}}, "actionQuote": {"group": "2027 年度行动", "title": "扩大报价单影响力", "intro": "让更多有货的商户在出货时找到合适的兜底回收商。", "rows": [["怎么做", "扩大按品类、货况查报价的触达范围，让卖家能看懂收货标准，并依报价发货。"], ["期待的改变", "回收商持续收到匹配的货，卖家更快确认收价与履约方式。"]], "figure": {"caption": "从报价覆盖到交易", "kind": "steps", "items": [["扩大触达", "覆盖有货的小 B"], ["找到对口报价", "看懂收货标准"], ["兜底成交", "回收商取得匹配货源"]], "point": "目标", "value": "提升兜底回收商的交易。"}}, "actionFixed": {"group": "2027 年度行动", "title": "App 与微信一起卖", "intro": "一口价由卖家决定卖价。App 负责让货持续可见，微信群负责让对口买家及时响应。", "rows": [["怎么做", "经营 App 自由市场和微信担保贸易群，让持续挂牌和私域快卖协同，形成“1＋1”。"], ["期待的改变", "有库存要周转的卖家能持续展示，有硬通货要快出的卖家能更快接上买家。担保支付和群内治理提高付款意愿。"], ["微信专项经营目标", "全年累计拉新 10 万免费群用户，贸易群营收暂定 1,000 万元。两项付费权益按标价推算 1,199 万元。"]], "figure": {"caption": "一口价的“1＋1”", "kind": "choice", "items": [["侠客汇 App", "持续展示库存，让同行按需找货"], ["微信担保贸易群", "触达活跃买家，让适销货快速成交"]], "point": "目标", "value": "提高卖家按自己要价出货的效率。"}}, "actionBid": {"group": "2027 年度行动", "title": "扩线索、促报价、做先款", "intro": "让非标货卖家能更快收到可信的出价，并在符合条件时更早回款。", "rows": [["先让买家出价", "持续增加有效线索，围绕各品类组织能主动报价、愿意接货的专业买家。"], ["再改善回款体验", "拟提供担保先款结算。买家付款后按卖家风险核额，符合条件时在额度内先款。结算时效与授信条件待验证。"], ["收入口径", "卖家支付线索发布费 3 元/条，多品类可单独定价。"]], "figure": {"caption": "报价与先款结算", "kind": "steps", "items": [["扩大线索", "更多非标货进入抢单"], ["主动报价", "各领域买家按专长出价"], ["额度内先款", "买家已付款，平台评估卖家风险"]], "point": "拟建能力", "value": "符合条件的卖家可在核定额度内提前结算，额度与到账时点待设计。"}}, "actionAI": {"group": "2027 年度行动", "title": "从企业二手服务器回收跑通首单", "intro": "针对深圳企业的设备换代需求，先把一次回收做完整，再决定哪些品类和区域适合自营。", "figure": {"caption": "首单的执行顺序", "kind": "steps", "items": [["企业报货", "上线回收入口，走访有退役设备的企业"], ["商户报价", "目标是对接 7–8 家能快速报价的合作商户"], ["验收出货", "核实配置与货况，按约结算，由经销商接货"]], "point": "首阶段验证", "value": "用一笔实际交易核对货源、报价、验收、结算和出货是否能接起来。"}, "rows": [["从首单到可重复交易", "积累估价、验收和交付标准，逐步建立自营能力。合作商户补充品类和区域供给。"], ["行业教育", "用行业交流、培训和应用案例找到有设备买卖或部署需求的企业，再以实单验证。"]]}}</script><script>const modes = {
+  online: {heading:'离散商户找买家', small:'卖方 · 有货要周转', core:'买方 · 按专长收货', routes:['quotes','fixed','bid']},
+  offline: {heading:'核心商户卖库存', small:'买方 · 买货或调货', core:'卖方 · 深库存与专营品类', routes:['market','warehouse']}
+};
+const business = {
+  quotes:{name:'报价单兜底',need:'想先知道收价',type:'回收商报价',annual:{label:'回收商 · 报价单权益',amount:'14,999'},scene:'卖家先查当期收货标准，再发货给对口回收商。',pay:[['专业回收商','为展示报价、持续找到符合标准的货付费。']]},
+  fixed:{name:'一口价',need:'想按自己的价卖',type:'卖家定价',annual:{label:'挂牌卖家 · App 发布权益',amount:'2,999'},scene:'库存可在 App 持续挂牌，适合快卖的硬通货可进微信担保贸易群。',pay:[['App 挂牌卖家','购买发布和持续展示库存的权益。'],['微信群商户','首群免费；额外加群与高价值会员权益单独付费。']],},
+  bid:{name:'抢单竞价',need:'非标货要找行家',type:'买家竞价',annual:{label:'专业买家 · 竞拍权益',amount:'2,999'},scene:'大花机、偏门型号难估价，让多个识货买家主动报价。',pay:[['卖家','付 3 元/条线索发布费，触达对口买家。'],['专业买家','买竞拍权益，获得对口货源。']]},
+  market:{name:'线下通讯城',need:'深库存要驻场卖',type:'货主自卖',scene:'有深库存或专营品类的货主在档口展示现货，同行现场看货、调货。',pay:[['承租商户','为固定档口和来买货的同行客流付租。']]},
+  warehouse:{name:'代卖仓（共享仓）',need:'异地库存要本地卖',type:'委托代卖',scene:'货主把货寄到深圳并设底价，由仓方在授权范围内代卖、锁货、交付。',pay:[['寄售货主','为本地仓储、代卖和出货服务付费。']]}
+};
+let mode='online';
+const selected={online:'bid',offline:'warehouse'};
+const svg=document.getElementById('trade-svg');
+const mobile=document.getElementById('mobile-map');
+function actor(x,name,caption){
+  return '<g><rect class="role-box" x="'+x+'" y="76" width="174" height="84" rx="8"/><text class="role-title" x="'+(x+87)+'" y="111" text-anchor="middle">'+name+'</text><text class="role-label" x="'+(x+87)+'" y="138" text-anchor="middle">'+caption+'</text></g>';
+}
+function connector(y,online,active){
+  const port=118+(y-118)*.25;
+  function elbow(x1,y1,middle,y2,x2){
+    if(y1===y2)return 'M'+x1+' '+y1+'H'+x2;
+    const horizontal=Math.sign(x2-x1),vertical=Math.sign(y2-y1),r=7;
+    return 'M'+x1+' '+y1+' H'+(middle-horizontal*r)+' Q'+middle+' '+y1+' '+middle+' '+(y1+vertical*r)+' V'+(y2-vertical*r)+' Q'+middle+' '+y2+' '+(middle+horizontal*r)+' '+y2+' H'+x2;
+  }
+  const left=elbow(176,port,211,y,269),right=elbow(491,y,548,port,584);
+  const reverseLeft=elbow(269,y,211,port,176),reverseRight=elbow(584,port,548,y,491);
+  const end=active?'url(#arrow-on)':'url(#arrow-off)';
+  return '<g class="trade-wire'+(active?' active':'')+'"><path d="'+(online?left:reverseRight)+'"/><path d="'+(online?right:reverseLeft)+'" marker-end="'+end+'"/></g>';
+}
+function choice(key,y,active){
+  const v=business[key];
+  return '<g class="route" role="button" tabindex="0" aria-label="'+v.name+'，'+v.need+'" data-route="'+key+'" aria-pressed="'+active+'"><rect x="269" y="'+(y-29)+'" width="222" height="58" rx="8"/><circle class="choice-dot" cx="285" cy="'+y+'" r="4"/><text class="route-title" x="299" y="'+(y-2)+'">'+v.name+'</text><text class="route-label" x="299" y="'+(y+19)+'">'+v.need+'</text></g>';
+}
+function mobileEnd(role,name,desc){
+  return '<p class="mobile-end"><small>'+role+'</small><b>'+name+'</b><small>'+desc.split(' · ')[1]+'</small></p>';
+}
+function drawMap(){
+  const d=modes[mode],active=selected[mode],isOnline=mode==='online';
+  const yz=isOnline?[41,118,195]:[66,170];
+  const arrows='<desc id="diagram-desc">'+(isOnline?'线上货流从左至右，由离散商户卖给核心用户。':'线下货流从右至左，由核心商户卖给离散商户。')+'选择图中的卖法可显示付费价值。</desc><defs>'+[['on','var(--green)'],['off','var(--wire)']].map(([id,color])=>'<marker id="arrow-'+id+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="'+color+'"/></marker>').join('')+'</defs>';
+  svg.innerHTML=arrows+d.routes.map((key,i)=>key===active?'':connector(yz[i],isOnline,false)).join('')+connector(yz[d.routes.indexOf(active)],isOnline,true)+actor(2,'离散小 B',d.small)+actor(584,'核心付费用户',d.core)+d.routes.map((key,i)=>choice(key,yz[i],key===active)).join('');
+  const smallEnd=mobileEnd(isOnline?'卖方':'买方','离散小 B',d.small),coreEnd=mobileEnd(isOnline?'买方':'卖方','核心付费用户',d.core);
+  const options=d.routes.map(key=>'<button data-route="'+key+'" aria-pressed="'+(key===active)+'"><b>'+business[key].name+'</b><small>'+business[key].need+'</small></button>').join('');
+  mobile.innerHTML=(isOnline?smallEnd:coreEnd)+'<div class="mobile-routes" role="group" aria-label="可选卖法">'+options+'</div>'+(isOnline?coreEnd:smallEnd);
+  document.querySelectorAll('[data-channel]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.channel===mode)));
+  document.getElementById('direction-title').textContent=d.heading;
+  const v=business[active];
+  document.getElementById('path-type').textContent=v.type;
+  document.getElementById('selected-name').textContent=v.name;
+  document.getElementById('selected-scenario').textContent=v.scene;
+  document.getElementById('selected-pay').replaceChildren(...v.pay.map(([who,why])=>{
+    const row=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');
+    dt.textContent=who;dd.textContent=why;row.append(dt,dd);return row;
+  }));
+  const annual=v.annual;
+  document.getElementById('annual-rate').hidden=!annual;
+  document.getElementById('rate-benefit').textContent=annual ? annual.label : '';
+  document.getElementById('rate-number').textContent=annual ? annual.amount : '';
+  document.getElementById('biz-open').dataset.panel=active;
+  document.getElementById('trade-link').hidden=active!=='fixed';
+}
+document.querySelectorAll('[data-channel]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.channel;drawMap()}));
+function selectRoute(container,btn){
+  selected[mode]=btn.dataset.route;
+  drawMap();
+  container.querySelector('[data-route="'+selected[mode]+'"]').focus({preventScroll:true});
+}
+for(const element of [svg,mobile]){
+  element.addEventListener('click',event=>{
+    const btn=event.target.closest('[data-route]');
+    if(btn)selectRoute(element,btn);
+  });
+}
+svg.addEventListener('keydown',event=>{
+  const btn=event.target.closest('[data-route]');
+  if(btn&&(event.key==='Enter'||event.key===' ')){event.preventDefault();selectRoute(svg,btn)}
+});
+drawMap();
+
+const panels=JSON.parse(document.getElementById('panelData').textContent);
+const drawer=document.getElementById('drawer'), contents=document.getElementById('contents'), closeButton=document.getElementById('close');
+let opener;
+function el(tag,text,className) {
+  const node=document.createElement(tag);
+  if (text) node.textContent=text;
+  if (className) node.className=className;
+  return node;
+}
+function chart(spec) {
+  const fig=el('figure'); fig.append(el('figcaption',spec.caption));
+  if (spec.kind==='compare') {
+    const table=el('table',null,'dataTable'), head=table.createTHead().insertRow(), body=table.createTBody();
+    for(const name of ['业务','需求触发时点']) {const h=el('th',name); h.scope='col';head.append(h);}
+    for(const [name,value] of spec.items) {const row=body.insertRow(), h=el('th',name);h.scope='row';row.append(h,el('td',value));}
+    fig.append(table);
+  } else {
+    const ordered=spec.kind==='steps', group=el(ordered?'ol':'div',null,ordered?'steps':'pairs');
+    for (const [name,hint] of spec.items) {
+      const row=el(ordered?'li':'div',null,ordered?'':'pair');
+      row.append(el('b',name),el('small',hint));group.append(row);
+    }
+    fig.append(group);
+  }
+  return fig;
+}
+function openPanel(button) {
+  const entry=panels[button.dataset.panel], spec=entry.figure;
+  opener=button;
+  document.getElementById('group').textContent=entry.group;
+  const title=el('h2',entry.title); title.id='detailTitle';
+  const fact=el('div',null,'fact'); fact.append(el('b',spec.point),el('span',spec.value));
+  const details=el('details',null,'evidence'); details.append(el('summary','查看业务说明'),el('p',entry.intro,'intro'));
+  const rows=el('dl');
+  for (const [caption,body] of entry.rows) {const row=el('div',null,'datum');row.append(el('dt',caption),el('dd',body));rows.append(row);}
+  details.append(rows);
+  contents.replaceChildren(title,chart(spec),fact,details);
+  document.body.classList.add('modalOpen');
+  drawer.showModal();drawer.scrollTop=0;closeButton.focus({preventScroll:true});
+}
+document.querySelectorAll('[data-panel]').forEach(button=>button.addEventListener('click',()=>openPanel(button)));
+closeButton.addEventListener('click',()=>drawer.close());
+drawer.addEventListener('click',event=>{
+  if(event.target!==drawer)return;
+  const r=drawer.getBoundingClientRect();
+  if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)drawer.close();
+});
+drawer.addEventListener('close',()=>{document.body.classList.remove('modalOpen');opener?.focus({preventScroll:true});});
+
+const tradeProject=document.getElementById('wechat-trade');
+function openLinkedTradeProject() {
+  if (location.hash==='#wechat-trade') tradeProject.open=true;
+}
+document.getElementById('trade-link').addEventListener('click',()=>{tradeProject.open=true;});
+window.addEventListener('hashchange',openLinkedTradeProject);
+openLinkedTradeProject();
+</script></body></html>
